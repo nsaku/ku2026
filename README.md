@@ -1,1 +1,1 @@
-# ku2026
+[→資料はこちら](https://github.com/nsaku/ku2026/wiki)
